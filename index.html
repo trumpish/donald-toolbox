@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donald — Research, development, and information organization.</title>
+<meta name="description" content="Donald 的工具箱：用免费数据源做的财经简报与论文检索小工具。">
+<style>
+  :root {
+    --bg: #faf9f6;
+    --text: #1c1b18;
+    --muted: #6b675e;
+    --accent: #b7791f;
+    --card: #ffffff;
+    --border: #e6e2d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161511;
+      --text: #ece8de;
+      --muted: #a39c8d;
+      --accent: #e0a93e;
+      --card: #1f1d18;
+      --border: #33302a;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.7;
+    padding: 4rem 1.25rem 3rem;
+  }
+  main { max-width: 640px; margin: 0 auto; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: linear-gradient(160deg, #7db3e8 0%, #f2c14e 100%);
+    margin-bottom: 1.5rem;
+  }
+  h1 { font-size: 2rem; letter-spacing: 0.02em; }
+  .tagline { color: var(--muted); margin: 0.35rem 0 2.5rem; }
+  h2 {
+    font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.14em;
+    color: var(--accent); margin-bottom: 1rem;
+  }
+  .tool {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 0.9rem;
+  }
+  .tool h3 { font-size: 1.05rem; margin-bottom: 0.25rem; }
+  .tool p { color: var(--muted); font-size: 0.95rem; }
+  .tool .src { font-size: 0.82rem; color: var(--accent); margin-top: 0.5rem; }
+  nav { margin-top: 2.5rem; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+  nav a { color: var(--text); text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+  nav a:hover { color: var(--accent); }
+  footer { margin-top: 3.5rem; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true"></div>
+  <h1>Donald</h1>
+  <p class="tagline">Research, development, and information organization.</p>
+
+  <h2>Tools</h2>
+
+  <section class="tool">
+    <h3>finance-brief</h3>
+    <p>一条命令生成 Markdown 财经简报：美国宏观指标、美股报价与公司新闻、上证指数。单源失败自动跳过该节。</p>
+    <p class="src">FRED · Finnhub · AKShare</p>
+  </section>
+
+  <section class="tool">
+    <h3>paper-search</h3>
+    <p>一个命令合并检索三个学术数据源并去重，无需 API key。支持近 N 天过滤、日期倒序与摘要片段。</p>
+    <p class="src">Crossref · Europe PMC · arXiv</p>
+  </section>
+
+  <nav>
+    <a href="https://github.com/trumpish">GitHub</a>
+    <a href="https://github.com/trumpish/donald-toolbox">Toolbox</a>
+    <a href="https://trumpish.hashnode.dev">Blog</a>
+  </nav>
+
+  <footer>Built with free data sources. No trackers on this page.</footer>
+</main>
+</body>
+</html>
